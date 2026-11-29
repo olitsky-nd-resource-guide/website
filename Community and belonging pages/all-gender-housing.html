@@ -213,7 +213,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact Room Assignments">
+  <section class="container detail-contact-row" aria-label="Contact Room Assignments">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Have a question about All Gender Housing? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:rmassign@andrew.cmu.edu" data-email-open="email-template" data-email-to="rmassign@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Question about All Gender Housing</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student interested in All Gender Housing for next year. I have a question: [YOUR QUESTION].</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>

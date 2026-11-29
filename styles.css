@@ -1411,13 +1411,6 @@
     color: var(--color-neutral-gray-700);
   }
   .detail-step__body > .detail-list li + li { margin-top: 4px; }
-  /* Contact box on its own, for resources with no email or script to show beside it. */
-  .detail-contact-row--solo { grid-template-columns: minmax(0, 1fr); }
-  .detail-contact-row--solo .detail-contact__list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    column-gap: 32px;
-  }
   
   /* What to expect */
   .detail-expect {

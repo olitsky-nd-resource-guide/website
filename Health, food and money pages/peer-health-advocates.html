@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Drop in during PHA hours</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Highmark Center, Suite 403</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Drop in to Suite 403 (next to CaPS) in the Highmark Center during PHA hours: Monday to Wednesday, 11 a.m. to 6 p.m., and Thursday and Friday, 11 a.m. to 5 p.m.</p>
         </div>
@@ -190,7 +189,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">2</span><span class="sr-only">Step 2: </span>Or use the online form</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Online request form</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Use the <a href="https://cmu.ca1.qualtrics.com/jfe/form/SV_6sc9w85R6gfvu98" target="_blank" rel="noopener">online form<span class="sr-only"> (opens in a new tab)</span></a> to request a one-on-one session with a Peer Health Advocate, a group program, or a safer sex or emergency kit.</p>
         </div>
@@ -203,7 +201,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Or email the PHAs</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Email</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Email the PHAs at <a href="mailto:cmupha@andrew.cmu.edu">cmupha@andrew.cmu.edu</a>.</p>
         </div>
@@ -213,7 +210,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact Health Promotion">
+  <section class="container detail-contact-row" aria-label="Contact Health Promotion">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Have a health question? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:cmupha@andrew.cmu.edu" data-email-open="email-template" data-email-to="cmupha@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Question for a Peer Health Advocate</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student and I have a question about [HEALTH TOPIC]. Could I talk with a Peer Health Advocate?</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>

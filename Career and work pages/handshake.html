@@ -190,7 +190,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">2</span><span class="sr-only">Step 2: </span>Select &ldquo;Jobs&rdquo;</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Handshake</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Select &ldquo;Jobs&rdquo; to search on-campus jobs, internships and full-time jobs.</p>
         </div>
@@ -203,7 +202,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Use filters to narrow your search</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Handshake</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Use the filters to narrow down your search.</p>
           <p class="detail-tip"><strong>Look for events too.</strong> Handshake also lists career fairs, workshops and networking events you can register for, like <a href="student-employer-connect-events.html">Student-Employer Connect Events</a>.</p>
@@ -214,7 +212,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact the Career and Professional Development Center">
+  <section class="container detail-contact-row" aria-label="Contact the Career and Professional Development Center">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Stuck in Handshake? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:career@andrew.cmu.edu" data-email-open="email-template" data-email-to="career@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Help with Handshake</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student and I need help with Handshake: [WHAT&rsquo;S NOT WORKING, FOR EXAMPLE LOGGING IN OR FINDING JOBS].</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>

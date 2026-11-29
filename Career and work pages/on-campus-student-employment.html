@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Read about student employment</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>CPDC website</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Review the <a href="https://www.cmu.edu/career/student-employment/for-students/index.html" target="_blank" rel="noopener">Student Employment page<span class="sr-only"> (opens in a new tab)</span></a> for students.</p>
         </div>
@@ -203,7 +202,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Select &ldquo;Jobs&rdquo; and search</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Handshake</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Select &ldquo;Jobs.&rdquo; Then use the filters to narrow your search to on-campus jobs.</p>
         </div>
@@ -213,7 +211,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact the Career and Professional Development Center">
+  <section class="container detail-contact-row" aria-label="Contact the Career and Professional Development Center">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Have a question about campus jobs? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:career@andrew.cmu.edu" data-email-open="email-template" data-email-to="career@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Question about on-campus jobs</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student looking for an on-campus job. I have a question: [YOUR QUESTION, FOR EXAMPLE HOW MANY HOURS I CAN WORK].</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>

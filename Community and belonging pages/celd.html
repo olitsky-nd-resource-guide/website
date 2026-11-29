@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Open the CELD website</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>CELD website</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Go to the <a href="https://www.cmu.edu/student-affairs/celd/index.html" target="_blank" rel="noopener">CELD website<span class="sr-only"> (opens in a new tab)</span></a> to learn about student engagement, student leadership, democratic engagement and community partnerships.</p>
         </div>
@@ -203,7 +202,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Pick something and go</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Varies by event</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Browse and pick something that sounds good. Questions? Stop by the CELD Office in Cohon University Center, Suite 102-104.</p>
         </div>
@@ -213,7 +211,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact CELD">
+  <section class="container detail-contact-row" aria-label="Contact CELD">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Want help finding a way to get involved? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:celd@andrew.cmu.edu" data-email-open="email-template" data-email-to="celd@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Getting involved with CELD</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student interested in [LEADERSHIP, VOLUNTEERING OR CONNECTING WITH PITTSBURGH]. Could you help me find a good place to start?</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>

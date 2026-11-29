@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Fill out the Pantry Registration and Shopping Form</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>PantrySoft (online)</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Fill out the <a href="https://app.pantrysoft.com/login/cmu1" target="_blank" rel="noopener">Pantry Registration and Shopping Form<span class="sr-only"> (opens in a new tab)</span></a> every time you want to shop. It takes you to the appointment scheduler. The first time each academic year, you also register.</p>
           <p class="detail-tip"><strong>No appointment?</strong> Walk-ins are welcome starting one hour after the Pantry opens, except on Wednesdays and Thursdays during the school year. You&rsquo;ll fill out the registration form when you arrive.</p>
@@ -192,9 +191,8 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">2</span><span class="sr-only">Step 2: </span>Pick a day and time</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Appointment scheduler</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
-          <p>Pick a day and time on the shopping calendar in the appointment scheduler. You&rsquo;ll get an email confirming it. Shopping hours can change, so check the scheduler for current times.</p>
+          <p>Pick a day and time on the shopping calendar in the appointment scheduler. You will receive an email confirmation confirming your selected day and time. Shopping hours can change, so check the scheduler for current times.</p>
           <p>Need to change it? Use the links in your confirmation email to reschedule or cancel.</p>
         </div>
       </li>
@@ -217,7 +215,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact the CMU Pantry">
+  <section class="container detail-contact-row" aria-label="Contact the CMU Pantry">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Have a question about the Pantry? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:cmu-pantry@andrew.cmu.edu" data-email-open="email-template" data-email-to="cmu-pantry@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Question about the CMU Pantry</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student and I have a question about the Pantry: [YOUR QUESTION, FOR EXAMPLE HOURS OR FOOD FOR A DIETARY NEED].</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>
@@ -226,7 +247,6 @@
         <div><dt>Inside</dt><dd>Turn left, then walk to the dining room outside the Pantry</dd></div>
         <div><dt>Email</dt><dd><a href="mailto:cmu-pantry@andrew.cmu.edu">cmu-pantry@andrew.cmu.edu</a></dd></div>
         <div><dt>Phone</dt><dd><a href="tel:4122688704">412-268-8704</a> (CELD office line)</dd></div>
-        <div><dt>Source</dt><dd><a href="https://www.cmu.edu/student-affairs/resources/cmu-pantry/index.html" target="_blank" rel="noopener">CMU Pantry<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
       </dl>
     </aside>
   </section>

@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Open the Student Affairs calendar</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>events.cmu.edu</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Go to the <a href="https://events.cmu.edu/student-affairs/all" target="_blank" rel="noopener">Student Affairs events calendar<span class="sr-only"> (opens in a new tab)</span></a>.</p>
         </div>
@@ -190,7 +189,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">2</span><span class="sr-only">Step 2: </span>Check the CMU events calendar too</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>events.cmu.edu</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <!-- SLICE calendar page is gone (404). CMU calendar link is from the SIT University Calendars page. -->
           <p>The <a href="https://events.cmu.edu/all" target="_blank" rel="noopener">CMU events calendar<span class="sr-only"> (opens in a new tab)</span></a> lists events from across the university. For clubs, try <a href="tartanconnect.html">TartanConnect</a>.</p>
@@ -204,7 +202,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Pick an event and go</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>In person or virtual</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Choose something that sounds good, in person or virtual, and add it to your calendar.</p>
         </div>
@@ -214,7 +211,30 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Campus event calendars">
+  <section class="container detail-contact-row" aria-label="Campus event calendars">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">Looking for a certain kind of event? Send this email</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="mailto:SIToffice@andrew.cmu.edu" data-email-open="email-template" data-email-to="SIToffice@andrew.cmu.edu">Write this email</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy message</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <p class="detail-email__subject"><span class="detail-email__label">Subject</span> <span data-email-part="subject">Question about campus events</span></p>
+          <div data-email-part="body">
+            <p>Hi,</p>
+            <p>I&rsquo;m a CMU student and I&rsquo;m looking for events about [TOPIC OR INTEREST]. Could you point me to any that are coming up?</p>
+          </div>
+          <p data-email-part="closing">Thank you,<br>[YOUR NAME]</p>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Calendars</h2>

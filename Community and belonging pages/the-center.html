@@ -177,7 +177,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">1</span><span class="sr-only">Step 1: </span>Visit The Center</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Cohon University Center, Lower Level 75</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Stop by and meet the Center team and Ambassadors, 7 days a week. It&rsquo;s on the lower level of the Cohon University Center, across from the University Store.</p>
         </div>
@@ -204,7 +203,6 @@
           <h3 class="detail-step__title"><span class="detail-step__num" aria-hidden="true">3</span><span class="sr-only">Step 3: </span>Follow The Center on Instagram</h3>
           <ul class="detail-chips">
             <li class="detail-chip detail-chip--where"><svg aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Instagram</li>
-            <li class="detail-chip"><svg aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>You need: nothing</li>
           </ul>
           <p>Follow <a href="https://www.instagram.com/thecentercmu/" target="_blank" rel="noopener">@thecentercmu<span class="sr-only"> (opens in a new tab)</span></a> for updates.</p>
         </div>
@@ -214,7 +212,27 @@
   </section>
 
   <!-- ===================== Contact ===================== -->
-  <section class="container detail-contact-row detail-contact-row--solo" aria-label="Contact The Center">
+  <section class="container detail-contact-row" aria-label="Contact The Center">
+    <div class="detail-email">
+
+      <img class="detail-email__icon" src="../images/details-icons/send-email.png" alt="">
+      <div class="detail-email__body">
+        <div class="detail-email__head">
+          <h2 class="detail-email__title">What to say when you call or stop by</h2>
+          <div class="detail-email__actions">
+            <a class="detail-email__open" href="tel:4122682150">Call 412-268-2150</a>
+            <button class="detail-email__copy" type="button" data-copy-target="email-template">Copy script</button>
+          </div>
+        </div>
+        <div class="detail-email__template" id="email-template">
+          <div data-email-part="body">
+            <p>Hi, I&rsquo;m a CMU student. I&rsquo;d like to learn more about The Center and how I can get involved.</p>
+          </div>
+        </div>
+        <p class="detail-email__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
     <aside class="detail-contact" aria-labelledby="contact-title">
       <img class="detail-contact__icon" src="../images/details-icons/contact.png" alt="">
       <h2 class="detail-contact__title" id="contact-title">Contact</h2>
