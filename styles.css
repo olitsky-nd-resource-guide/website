@@ -90,13 +90,16 @@
       background-size: contain;
     }
   
-    /* Hide links until menu is opened */
-    .site-nav .navbar-collapse:not(.show) {
+    /* Hide links until menu is opened. Bootstrap adds .collapsing while it
+       slides the menu open or shut, so keep it visible then too, or the menu
+       stays hidden for the whole animation and pops in late. */
+    .site-nav .navbar-collapse:not(.show):not(.collapsing) {
       display: none;
     }
-  
+
     /* Show expanded menu as a full-width panel under the header */
-    .site-nav .navbar-collapse.show {
+    .site-nav .navbar-collapse.show,
+    .site-nav .navbar-collapse.collapsing {
       display: block;
       position: absolute;
       top: 100%;
@@ -386,11 +389,19 @@
     font: 400 15px/1 var(--font-sans);
   }
   
-  /* Remove Bootstrap's default input focus border */
+  /* Search box focus: the same light blue glow the Search button gets from
+     Bootstrap's .btn:focus, drawn around the icon and the text box together.
+     Each half gets the glow, and clip-path trims the edge where they meet
+     (and the edge touching the button) so it reads as one outline. */
   .search .form-control:focus {
     outline: none;
     border: none;
-    box-shadow: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    clip-path: inset(-0.2rem 0 -0.2rem 0);
+  }
+  .search:has(.form-control:focus) .input-group-text {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    clip-path: inset(-0.2rem 0 -0.2rem -0.2rem);
   }
   /* Search button */
   .search .input-group-append {
