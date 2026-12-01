@@ -1742,6 +1742,8 @@
     font: 700 30px/1 var(--font-serif);
     color: var(--color-neutral-white);
   }
+  /* Photos sit in the same square as the initials tiles */
+  .team__photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
   .team__initials--navy { background: var(--color-brand-weaver-blue); }
   .team__initials--plum { background: #5a2440; }
   .team__initials--red  { background: var(--color-brand-skibo-red); }
