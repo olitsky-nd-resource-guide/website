@@ -98,6 +98,8 @@
   // to all-resources.html).
   function cardLink(resource) {
     const link = resource.card.querySelector(".next-steps-link").cloneNode(true);
+    // The card's description isn't copied here, so drop the reference to it.
+    link.removeAttribute("aria-describedby");
     link.href = new URL(link.getAttribute("href"), window.StudentHelpGuide.allResourcesUrl).href;
     return link;
   }

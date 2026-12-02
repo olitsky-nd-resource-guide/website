@@ -1744,6 +1744,10 @@
   }
   /* Photos sit in the same square as the initials tiles */
   .team__photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+  /* Photo and name link to the person's LinkedIn as one link. */
+  .team__link { display: block; color: inherit; text-decoration: none; }
+  .team__link:hover { color: inherit; text-decoration: none; }
+  .team__link:hover strong { text-decoration: underline; }
   .team__initials--navy { background: var(--color-brand-weaver-blue); }
   .team__initials--plum { background: #5a2440; }
   .team__initials--red  { background: var(--color-brand-skibo-red); }

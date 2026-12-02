@@ -17,6 +17,10 @@ document.querySelectorAll(".resource-card[data-also-in]").forEach(card => {
     copy.querySelectorAll("[id]").forEach(el => { el.id += "--" + category; });
     const labelledBy = copy.getAttribute("aria-labelledby");
     if (labelledBy) copy.setAttribute("aria-labelledby", labelledBy + "--" + category);
+    // The "See next steps" link reads the card's description; point it at the renamed copy.
+    copy.querySelectorAll("[aria-describedby]").forEach(el => {
+      el.setAttribute("aria-describedby", el.getAttribute("aria-describedby") + "--" + category);
+    });
     grid.appendChild(copy);
   });
 });
