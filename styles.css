@@ -672,6 +672,10 @@
      color:white;
     }
   
+  /* Link in the "Made with" line, underlined so it reads as a link */
+  .site-footer p a { color: inherit; text-decoration: underline; }
+  .site-footer p a:hover { color: var(--color-neutral-white); }
+
   .site-footer strong { color: var(--color-neutral-white); }
   
   .site-footer__legal {
