@@ -1829,6 +1829,14 @@
   .about-partners strong { color: var(--color-neutral-ink); }
   .about-partners a { color: var(--color-brand-carnegie-red); text-decoration: underline; }
   .about-partners a:hover { color: var(--color-brand-skibo-red); }
+  .about-partners .detail-reviewed {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font: 400 14px/1.4 var(--font-sans);
+    color: var(--color-neutral-gray-600);
+  }
 
   @media (max-width: 960px) {
     .team { grid-template-columns: repeat(3, minmax(0, 1fr)); }
